@@ -1,13 +1,12 @@
-import { ScreenContent } from 'components/ScreenContent';
-import { StatusBar } from 'expo-status-bar';
-
-import './global.css';
+import "./global.css";
+import { Provider } from "react-redux";
+import { store } from "./src/redux/store";
+import AppNavigator from "./src/navigation/AppNavigator";
 
 export default function App() {
   return (
-    <>
-      <ScreenContent title="Home" path="App.tsx"></ScreenContent>
-      <StatusBar style="auto" />
-    </>
+    <Provider store={store}>
+      <AppNavigator />
+    </Provider>
   );
 }

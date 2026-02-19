@@ -1,10 +1,18 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./App.{js,ts,tsx}', './components/**/*.{js,ts,tsx}'],
-
-  presets: [require('nativewind/preset')],
+  content: [
+    "./App.{js,ts,tsx}",
+    "./src/**/*.{js,ts,tsx}",   // 🔥 THIS WAS MISSING
+  ],
+  presets: [require("nativewind/preset")],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        primary: "#2563eb",
+        card: "#1e293b",
+        darkbg: "#0f172a",
+      },
+    },
   },
   plugins: [],
 };
